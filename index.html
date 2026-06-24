@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>トレーニングの原理原則</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#5E88A6',
+                        bgLight: '#fbfbfd',
+                        textMain: '#1d1d1f',
+                        textMuted: '#86868b'
+                    },
+                    fontFamily: {
+                        sans: [
+                            '-apple-system',
+                            'BlinkMacSystemFont',
+                            '"Helvetica Neue"',
+                            '"Hiragino Sans"',
+                            '"Hiragino Kaku Gothic ProN"',
+                            '"Yu Gothic"',
+                            'sans-serif'
+                        ]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #fbfbfd;
+            color: #1d1d1f;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        /* スクロールアニメーション用 */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .fade-in-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Apple風の美しいカード */
+        .apple-card {
+            background: #ffffff;
+            border-radius: 24px;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .apple-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+        }
+        
+        /* テキストのグラデーション */
+        .text-gradient {
+            background: linear-gradient(135deg, #5E88A6 0%, #3a5d77 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="font-sans leading-relaxed">
+
+    <!-- ヒーローセクション -->
+    <header class="min-h-screen flex flex-col justify-center items-center text-center px-6 pt-20 pb-16">
+        <div class="fade-in-up max-w-3xl mx-auto">
+            <p class="text-primary font-semibold tracking-widest text-sm mb-4 uppercase">Body Make Rules</p>
+            <h1 class="text-4xl md:text-6xl font-bold tracking-tight text-textMain mb-8 leading-tight">
+                トレーニングの<br class="md:hidden" />原理原則
+            </h1>
+            <p class="text-xl md:text-2xl text-textMuted font-medium mb-12 leading-relaxed">
+                毎日運動しているのに、体が変わらない。<br>
+                効果が出ているのか分からない。<br>
+                それは「絶対に外せないルール」から<br class="md:hidden" />外れているからかもしれません。
+            </p>
+            <div class="text-base text-textMuted max-w-2xl mx-auto space-y-4">
+                <p>流行りのメソッドや裏技ではなく、科学的に証明された<strong class="text-textMain">普遍的なルール（原理原則）</strong>を知ることが、結果を出すための最短ルートです。</p>
+            </div>
+            <div class="mt-16 animate-bounce">
+                <i data-lucide="chevron-down" class="w-8 h-8 text-primary mx-auto opacity-50"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3原理セクション -->
+    <section class="py-24 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-textMain mb-4">3つの原理</h2>
+                <p class="text-lg text-textMuted">身体の仕組みに関する根本的な法則</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- 1. 過負荷 -->
+                <div class="apple-card p-8 fade-in-up" style="transition-delay: 0ms;">
+                    <div class="w-14 h-14 rounded-full bg-[#f0f4f8] flex items-center justify-center mb-6">
+                        <i data-lucide="dumbbell" class="w-7 h-7 text-primary"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">過負荷の原理</h3>
+                    <p class="text-primary font-medium mb-4">「いつもと同じじゃ成長しない」</p>
+                    <p class="text-textMuted text-sm leading-relaxed">
+                        筋肉を成長させるには、常に体にとって「少しキツい」と感じる負荷を与え続ける必要があります。RPGゲームのように、強い敵に挑むことでレベルが上がります。
+                    </p>
+                </div>
+
+                <!-- 2. 可逆性 -->
+                <div class="apple-card p-8 fade-in-up" style="transition-delay: 100ms;">
+                    <div class="w-14 h-14 rounded-full bg-[#f0f4f8] flex items-center justify-center mb-6">
+                        <i data-lucide="rotate-ccw" class="w-7 h-7 text-primary"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">可逆性の原理</h3>
+                    <p class="text-primary font-medium mb-4">「やめたら元の状態に戻る」</p>
+                    <p class="text-textMuted text-sm leading-relaxed">
+                        トレーニングで得た筋肉や体力は、やめると元に戻ります。短期間でつけたものは早く落ち、長期間かけたものは落ちにくい。コツコツ継続することが大切です。
+                    </p>
+                </div>
+
+                <!-- 3. 特異性 -->
+                <div class="apple-card p-8 fade-in-up" style="transition-delay: 200ms;">
+                    <div class="w-14 h-14 rounded-full bg-[#f0f4f8] flex items-center justify-center mb-6">
+                        <i data-lucide="target" class="w-7 h-7 text-primary"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">特異性の原理</h3>
+                    <p class="text-primary font-medium mb-4">「やったことしか伸びない」</p>
+                    <p class="text-textMuted text-sm leading-relaxed">
+                        トレーニングは、刺激を与えた部位や機能だけが発達します。数学のテストのために漢字を練習しても意味がないように、目的に特化した努力が必要です。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5原則セクション -->
+    <section class="py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-textMain mb-4">5つの原則</h2>
+                <p class="text-lg text-textMuted">原理に基づく具体的な行動基準</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 1. 全面性 -->
+                <div class="apple-card p-8 fade-in-up">
+                    <div class="w-12 h-12 mb-5">
+                        <i data-lucide="activity" class="w-full h-full text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">全面性の原則</h3>
+                    <p class="text-sm font-semibold text-textMuted mb-3">全身バランス良く鍛える</p>
+                    <p class="text-textMuted text-sm">一部だけ鍛えるとバランスが崩れ、姿勢悪化や怪我の原因に。全身をバランス良く鍛えることで目的の部位も成長しやすくなります。</p>
+                </div>
+
+                <!-- 2. 漸進性 -->
+                <div class="apple-card p-8 fade-in-up">
+                    <div class="w-12 h-12 mb-5">
+                        <i data-lucide="trending-up" class="w-full h-full text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">漸進性の原則</h3>
+                    <p class="text-sm font-semibold text-textMuted mb-3">焦らず、少しずつステップアップ</p>
+                    <p class="text-textMuted text-sm">いきなり重すぎる負荷は怪我の元。「1回増やす」「1キロ上げる」など、焦らず少しずつ負荷を上げていくのが安全で確実なコツです。</p>
+                </div>
+
+                <!-- 3. 反復性 -->
+                <div class="apple-card p-8 fade-in-up">
+                    <div class="w-12 h-12 mb-5">
+                        <i data-lucide="repeat" class="w-full h-full text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">反復性の原則</h3>
+                    <p class="text-sm font-semibold text-textMuted mb-3">繰り返してこそ定着する</p>
+                    <p class="text-textMuted text-sm">1回では体は変わりません。数週間、数ヶ月と反復継続して初めて変化が現れます。無理なく生活に取り入れ習慣化させましょう。</p>
+                </div>
+
+                <!-- 4. 個別性 -->
+                <div class="apple-card p-8 fade-in-up lg:col-start-1 lg:col-end-2 lg:ml-auto">
+                    <div class="w-12 h-12 mb-5">
+                        <i data-lucide="user" class="w-full h-full text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">個別性の原則</h3>
+                    <p class="text-sm font-semibold text-textMuted mb-3">自分に合ったやり方を見つける</p>
+                    <p class="text-textMuted text-sm">年齢、体力、骨格などは人それぞれ。憧れの人と全く同じメニューではなく、自分自身の体と向き合いカスタマイズすることが大切です。</p>
+                </div>
+
+                <!-- 5. 意識性 -->
+                <div class="apple-card p-8 fade-in-up lg:col-start-2 lg:col-end-3">
+                    <div class="w-12 h-12 mb-5">
+                        <i data-lucide="brain" class="w-full h-full text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">意識性の原則</h3>
+                    <p class="text-sm font-semibold text-textMuted mb-3">今、どこを鍛えているか意識する</p>
+                    <p class="text-textMuted text-sm">「今この筋肉が収縮している」と意識するだけで筋肉への信号が強くなり質が向上します。「何のためのトレーニングか」という目的意識も重要です。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- まとめセクション -->
+    <section class="py-24 px-6 bg-white border-t border-gray-100">
+        <div class="max-w-3xl mx-auto text-center fade-in-up">
+            <h2 class="text-3xl font-bold text-textMain mb-8">身体を変える唯一の方法</h2>
+            <div class="bg-[#f0f4f8] rounded-3xl p-8 md:p-12">
+                <p class="text-xl md:text-2xl font-medium text-textMain leading-relaxed mb-6">
+                    「自分に合ったトレーニングを、<br class="md:hidden"/>少しずつ頑張りながら、<br class="md:hidden"/>コツコツ継続する。」
+                </p>
+                <p class="text-textMuted">
+                    迷った時や停滞した時は、ぜひこの「3原理・5原則」を思い返してみてください。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-8 text-center text-sm text-textMuted">
+        <p>&copy; Training Principles & Rules.</p>
+    </footer>
+
+    <!-- スクリプト -->
+    <script>
+        // Lucideアイコンの初期化
+        lucide.createIcons();
+
+        // スクロール時のフェードインアニメーション
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, {
+                threshold: 0.1, // 10%見えたら発火
+                rootMargin: "0px 0px -50px 0px"
+            });
+
+            document.querySelectorAll('.fade-in-up').forEach((el) => {
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
